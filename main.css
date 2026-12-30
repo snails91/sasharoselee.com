@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+	body { margin: 0; padding: 16px 16px 120px; }
+	.box { padding: 12px; margin-bottom: 12px; background: #ddd; }
+
+
+/* basic classes */
+.uppercase { text-transform: uppercase; }
+
+.centred { text-align: center; }
+	
+.underlined {
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+		text-decoration-thickness: 1px;
+}
+
+/* header features */
+header {
+	background-color: hsl(410 80% 80%);
+	padding: 12px; margin-bottom: 12px; 
+}
+.name {
+	padding: 12px; margin-bottom: 12px; 
+	position:relative;
+	background-color: hsl(0, 66%, 48%);
+			height:36px;
+
+}
+.language { 
+	padding: 12px; margin-bottom: 12px; 
+		position:absolute;
+		right: 8px;
+		background-color: hsl(200 40% 60%);
+		}
+
+nav {
+		position:relative;
+		left:40px;
+		gap: 8px;
+		margin-top: 12px;
+		margin-bottom: 12px;
+		height:24px;
+		background-color: hsl(122, 40%, 60%);
+}
